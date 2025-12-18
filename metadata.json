@@ -1,0 +1,7 @@
+{
+  "name": "Aneczkowa Kolorowanka",
+  "description": "Magiczna aplikacja zmieniająca Twoje zdjęcia w profesjonalne kolorowanki po numerkach w delikatnym, różowym stylu.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
